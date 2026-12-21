@@ -1,0 +1,22 @@
+---
+title: "Investigar cómo sabemos"
+subtitle: "Periodismo, datos, ciencia y una exploración continua de cómo comprendemos el mundo."
+---
+
+Mi trabajo comienza con preguntas: ¿cómo producimos conocimiento?, ¿cómo interpretamos la evidencia? y ¿cómo comprendemos fenómenos complejos?
+
+Con una formación en periodismo y una trayectoria académica que ahora continúa en la física, exploro las intersecciones entre investigación científica, datos, tecnología y sociedad.
+
+## Explorar
+
+**[Proyectos](projects.qmd)**
+
+Una selección de proyectos relacionados con gestión de información, análisis de datos y métodos computacionales.
+
+**[NaN](nan.qmd)**
+
+Un espacio editorial para ensayos, ideas y exploraciones sobre ciencia, matemáticas, conocimiento y sociedad.
+
+**[Sobre mí](about.qmd)**
+
+Mi trayectoria, intereses y recorrido académico actual.

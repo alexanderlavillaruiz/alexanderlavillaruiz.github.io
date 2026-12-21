@@ -1,0 +1,22 @@
+project:
+  render:
+    - "en/*.qmd"
+
+website:
+  navbar:
+    left:
+      - text: Home
+        href: en/index.qmd
+      - text: About
+        href: en/about.qmd
+      - text: Projects
+        href: en/projects.qmd
+      - text: NaN
+        href: en/nan.qmd
+      - text: Contact
+        href: en/contact.qmd
+    right:
+      - text: EN
+        href: en/index.qmd
+      - text: ES
+        href: es/index.qmd

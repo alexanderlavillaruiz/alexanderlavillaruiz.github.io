@@ -1,0 +1,22 @@
+---
+title: "Investigating how we know"
+subtitle: "Journalism, data, science, and an ongoing exploration of how we understand the world."
+---
+
+My work begins with questions: how do we produce knowledge, how do we interpret evidence, and how do we make sense of complex phenomena?
+
+With a background in journalism and an ongoing education in physics, I explore the intersections between scientific inquiry, data, technology, and society.
+
+## Explore
+
+**[Projects](projects.qmd)**
+
+Selected projects involving information management, data analysis, and computational methods.
+
+**[NaN](nan.qmd)**
+
+An editorial space for essays, ideas, and explorations about science, mathematics, knowledge, and society.
+
+**[About](about.qmd)**
+
+My background, interests, and current academic journey.
