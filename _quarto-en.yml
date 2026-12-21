@@ -17,6 +17,6 @@ website:
         href: en/contact.qmd
     right:
       - text: EN
-        href: en/index.qmd
+        href: en/index.html
       - text: ES
-        href: es/index.qmd
+        href: es/index.html
