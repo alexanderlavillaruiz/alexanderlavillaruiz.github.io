@@ -1,6 +1,8 @@
 project:
   render:
     - "es/*.qmd"
+    - "es/nan/*.qmd"
+    - "es/nan/*/index.qmd"
 
 website:
   navbar:
